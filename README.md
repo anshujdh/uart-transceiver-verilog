@@ -1,4 +1,4 @@
-\# UART Transceiver in Verilog
+# UART Transceiver in Verilog
 
 
 
@@ -6,39 +6,39 @@ A UART (Universal Asynchronous Receiver Transmitter) designed in Verilog HDL. Th
 
 
 
-\## Features
+## Features
 
 
 
-\- UART Transmitter
+- UART Transmitter
 
-\- UART Receiver
+- UART Receiver
 
-\- Baud Rate Generator
+- Baud Rate Generator
 
-\- Loopback communication (TX → RX)
+- Loopback communication (TX → RX)
 
-\- Functional Testbench
-
-
-
-\## Specifications
+- Functional Testbench
 
 
 
-\- Language: Verilog HDL
-
-\- EDA Tool: Xilinx Vivado
-
-\- Clock Frequency: 100 MHz
-
-\- Baud Rate: 9600 bps
-
-\- Frame Format: 8 Data Bits, No Parity, 1 Stop Bit (8N1)
+## Specifications
 
 
 
-\## Project Structure
+- Language: Verilog HDL
+
+- EDA Tool: Xilinx Vivado
+
+- Clock Frequency: 100 MHz
+
+- Baud Rate: 9600 bps
+
+- Frame Format: 8 Data Bits, No Parity, 1 Stop Bit (8N1)
+
+
+
+## Project Structure
 
 
 
@@ -90,47 +90,27 @@ UART/
 
 
 
-\## RTL Schematics
+## RTL Schematics
 
 
 
-\### Top Module
+### Top Module
 
 
 
-!\[Top RTL](images/top\_rtl.png)
+![Top RTL](images/top_rtl.png)
 
 
 
-\### Baud Rate Generator
+### Baud Rate Generator
 
 
 
-!\[Baud Generator RTL](images/baud\_generator\_rtl.png)
+![Baud Generator RTL](images/baud_generator_rtl.png)
 
 
 
-\### UART Transmitter
-
-
-
-Part 1
-
-
-
-!\[Transmitter Part 1](images/transmitter\_1.png)
-
-
-
-Part 2
-
-
-
-!\[Transmitter Part 2](images/transmitter\_2.png)
-
-
-
-\### UART Receiver
+### UART Transmitter
 
 
 
@@ -138,7 +118,7 @@ Part 1
 
 
 
-!\[Receiver Part 1](images/receiver\_1.png)
+![Transmitter Part 1](images/transmitter_1.png)
 
 
 
@@ -146,11 +126,31 @@ Part 2
 
 
 
-!\[Receiver Part 2](images/receiver\_2.png)
+![Transmitter Part 2](images/transmitter_2.png)
 
 
 
-\## Simulation
+### UART Receiver
+
+
+
+Part 1
+
+
+
+![Receiver Part 1](images/receiver_1.png)
+
+
+
+Part 2
+
+
+
+![Receiver Part 2](images/receiver_2.png)
+
+
+
+## Simulation
 
 
 
@@ -162,21 +162,21 @@ Example transmitted data:
 
 
 
-\- `0x41`
+- `0x41`
 
-\- `0x55`
-
-
-
-\### Simulation Waveform
+- `0x55`
 
 
 
-!\[Simulation Waveform](images/waveform.png)
+### Simulation Waveform
 
 
 
-\## Results
+![Simulation Waveform](images/waveform.png)
+
+
+
+## Results
 
 
 
@@ -184,7 +184,7 @@ The UART transmitter and receiver were successfully verified through simulation.
 
 
 
-\## Author
+## Author
 
 
 
