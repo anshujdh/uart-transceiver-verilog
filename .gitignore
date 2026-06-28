@@ -1,0 +1,6 @@
+# Vivado temporary files
+*.jou
+*.log
+*.wdb
+*.wcfg
+.Xil/
