@@ -31,7 +31,8 @@ module uart_top_tb(
     reg rdy_clr;
     wire [7:0] dout;
     wire busy;
-    uart_top dut(rst,clk,wr_en,rdy_clr,data_in,tx,rdy,busy,dout);
+    wire tx_done;
+    uart_top dut(rst,clk,wr_en,rdy_clr,data_in,tx,rdy,busy,tx_done,dout);
     initial begin
     {clk,rst,data_in,rdy_clr,wr_en} = 0;
     end
@@ -76,7 +77,14 @@ module uart_top_tb(
     
        #20000000; $finish;
     end
-    
+    always @(posedge clk) begin
+    if(tx_done)
+        $display("T=%0t TX DONE", $time);
+end
+initial begin
+    $dumpfile("uart_wave.vcd");
+    $dumpvars(0, uart_top_tb);
+end
  
     
 endmodule
